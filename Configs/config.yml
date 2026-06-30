@@ -5,7 +5,7 @@
 # ======================================================================================
 # NOTE: BOT_TOKEN & MONGO CLIENT DETAILS ARE STORED IN THE .env FILE!
 # The prefix for the bots commands
-Prefix: "!"
+Prefix: "aze"
 
 # Set what the bot is currently playing
 bot_status_text: "[!] | Modern Economy"
